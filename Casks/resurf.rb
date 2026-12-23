@@ -1,6 +1,6 @@
 cask "resurf" do
-  version "2.14.0,140"
-  sha256 "3920c00b9b6d8ae1591149d32ad1509141c94195838409f6820442f53583f485"
+  version "2.17.1,147"
+  sha256 "84c72515b81d0b2e6d9b66befe4070428c8c71c8edb5ff2a50e3b3664043b1e8"
 
   url "https://resurf-native.s3.us-east-1.amazonaws.com/downloads/Resurf-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Resurf"
